@@ -1,4 +1,6 @@
 Welcome to the DataSheets wiki!
+
+
 GenerativeAI User Interaction Tool 'DataSheetz'
 Overview
 This tool interacts with Google's GenerativeAI to generate textual responses based on user-provided prompts. It continues to interact with the user, processing data until they decide to stop.
